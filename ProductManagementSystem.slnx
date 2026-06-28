@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="docker-compose.yml" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="ProductManagementSystem.API/ProductManagementSystem.API.csproj" />
+    <Project Path="ProductManagementSystem.Application/ProductManagementSystem.Application.csproj" />
+    <Project Path="ProductManagementSystem.Domain/ProductManagementSystem.Domain.csproj" />
+    <Project Path="ProductManagementSystem.Infrastructure/ProductManagementSystem.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="ProductManagementSystem.API.Tests/ProductManagementSystem.API.Tests.csproj" />
+    <Project Path="ProductManagementSystem.Application.Tests/ProductManagementSystem.Application.Tests.csproj" />
+    <Project Path="ProductManagementSystem.Infrastructure.Tests/ProductManagementSystem.Infrastructure.Tests.csproj" />
+  </Folder>
+</Solution>

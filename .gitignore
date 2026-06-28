@@ -1,0 +1,14 @@
+.vs/
+bin/
+obj/
+
+*.user
+*.suo
+*.cache
+*.dbmdl
+*.pdb
+
+Logs/
+TestResults/
+
+.vscode/

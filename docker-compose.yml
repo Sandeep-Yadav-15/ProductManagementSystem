@@ -1,0 +1,12 @@
+version: '3.4'
+
+services:
+  productmanagementapi:
+    image: productmanagementapi
+
+    build:
+      context: .
+      dockerfile: src/ProductManagementSystem.API/Dockerfile
+
+    ports:
+      - "8080:8080"
